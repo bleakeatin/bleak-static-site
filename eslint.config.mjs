@@ -3,7 +3,13 @@ import js from "@eslint/js";
 export default [
   js.configs.recommended,
   {
-    ignores: ["dist/**", ".wrangler/**", "coverage/**"],
+    ignores: [
+      "dist/**",
+      ".wrangler/**",
+      "coverage/**",
+      "playwright-report/**",
+      "test-results/**",
+    ],
   },
   {
     files: ["**/*.js", "**/*.mjs"],
@@ -12,10 +18,12 @@ export default [
       sourceType: "module",
       globals: {
         console: "readonly",
-        document: "readonly",
-        Intl: "readonly",
         Date: "readonly",
+        document: "readonly",
+        fetch: "readonly",
+        Intl: "readonly",
         process: "readonly",
+        setTimeout: "readonly",
         URL: "readonly",
       },
     },

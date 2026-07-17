@@ -7,6 +7,8 @@
 - [ ] Formatting passes
 - [ ] HTML/CSS/JS linting passes
 - [ ] Unit/static tests pass
+- [ ] Integration tests pass
+- [ ] Browser E2E tests pass
 - [ ] Accessibility checks pass
 - [ ] Link checks pass
 - [ ] Secret scan passes

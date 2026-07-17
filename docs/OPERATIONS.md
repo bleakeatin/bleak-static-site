@@ -11,6 +11,8 @@ This repository intentionally has an overbuilt pipeline for a tiny static site. 
    - CSS linting
    - JavaScript linting
    - Node test runner tests
+   - HTTP integration tests against the built `dist/` artifact
+   - Playwright browser E2E tests
    - static accessibility checks
    - local asset/link checks
    - secret scanning
